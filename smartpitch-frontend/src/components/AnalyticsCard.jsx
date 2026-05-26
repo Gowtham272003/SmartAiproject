@@ -1,0 +1,15 @@
+function AnalyticsCard({ title, value }) {
+
+    return (
+
+        <div className="card shadow p-4 text-center">
+
+            <h5>{title}</h5>
+
+            <h2>{value}</h2>
+
+        </div>
+    );
+}
+
+export default AnalyticsCard;
